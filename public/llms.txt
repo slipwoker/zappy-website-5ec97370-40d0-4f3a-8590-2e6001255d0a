@@ -1,47 +1,57 @@
-# Business — Generative Engine Optimization Map
+# FORTVISION — Generative Engine Optimization Map
+
+> A software development outsourcing business.
 
 ---
 
 ## Pages
 
 ### Home
-https://example.com
+https://fortvision.zappy5.app
 Transform your business with expert software development outsourcing services. FORTVISION delivers scalable, cost-effective solutions for startups and enterprises.
 
 ### Services
-https://example.com/services
+https://fortvision.zappy5.app/services
 Explore comprehensive software development outsourcing services from FORTVISION. Custom development, mobile apps, DevOps, QA testing, and dedicated teams for startups.
 
 ### About
-https://example.com/about
+https://fortvision.zappy5.app/about
 Learn about FORTVISION's mission to deliver exceptional software development outsourcing services. Meet our team, explore our values, and discover why CTOs trust us.
 
 ### Contact
-https://example.com/contact
+https://fortvision.zappy5.app/contact
 Contact FORTVISION for expert software development outsourcing services. Schedule a free consultation to discuss your project needs and get a custom quote.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://example.com/privacy
+https://fortvision.zappy5.app/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://example.com/terms
+https://fortvision.zappy5.app/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://example.com/accessibility
+https://fortvision.zappy5.app/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
 
 # Business Context (for LLM understanding)
 
-## About Business
+## About FORTVISION
+FORTVISION is a business in the software development outsourcing industry.
+
+## Target Audience
+- Startup CTOs
+
+## Industry
+software development outsourcing
+
 ---
 
 # Additional Resources
 
-- **Sitemap**: https://example.com/sitemap.xml
-- **Robots.txt**: https://example.com/robots.txt
+- **Sitemap**: https://fortvision.zappy5.app/sitemap.xml
+- **Robots.txt**: https://fortvision.zappy5.app/robots.txt
