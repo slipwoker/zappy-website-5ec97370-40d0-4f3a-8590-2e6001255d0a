@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fortvision-5ec97370.zappy5.app/sitemap.xml
